@@ -1,0 +1,30 @@
+.box{
+    background-color: royalblue;
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+    margin: 10px;
+}
+.box{
+    background-color: turquoise;
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+    margin: 10px;
+}
+.box{
+    background-color: powderblue;
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+    margin: 10px;
+}
+.bix{
+    background-color: lightpink;
+    width: 1200px;
+    height: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+}
